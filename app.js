@@ -2,7 +2,7 @@ import {departureSummary} from './departure.js?v=1';
 import {offline} from './offline.js?v=1';
 import {createArticlePhotos} from './article-photos.js?fix=2';
 const articlePhotos=createArticlePhotos({getItem:id=>state.data.items.find(x=>x.id===id),store,reload:load,toast,openPhoto:openLightbox});
-import {store} from './api.js?v=23';
+import {store} from './api.js?functies=1';
 import {createPreparation} from './preparation.js?location=1';
 import {createNavigation} from './navigation.js?clear=1';
 const preparation=createPreparation({getState:()=>state,store,header,nav,search,scopeBar,render,load,toast,openPhoto:src=>navigation.openPhoto(src),openPreparation});
