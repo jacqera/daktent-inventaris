@@ -22,9 +22,9 @@
 .measure-dialog form>.dialog-close{position:relative;inset:auto;display:block;margin:0 0 8px auto;z-index:2}
 .departure-prep-link{width:100%;min-height:46px;margin:0 0 14px;text-align:left;padding:10px 14px}
 
-.start-location-filter{margin:0 0 14px}
-.start-location-filter select{
+.start-location-filter,.inventory-category-filter{margin:0 0 14px}
+.start-location-filter select,.inventory-category-filter select{
   width:auto;max-width:100%;min-height:44px;padding:6px 10px;border:1px solid var(--line);
   border-radius:10px;background:#22212a;color:#fff;color-scheme:dark;font-size:16px;cursor:pointer
 }
-.start-location-filter select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.start-location-filter select:focus-visible,.inventory-category-filter select:focus-visible{outline:2px solid var(--pink);outline-offset:2px}

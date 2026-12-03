@@ -1,13 +1,13 @@
 const CACHE_PREFIX = 'daktent-inventaris-shell-';
-const CACHE = CACHE_PREFIX + 'offline5';
+const CACHE = CACHE_PREFIX + 'offline6';
 const OLD_DAKTENT_CACHES = ['daktent-v23-load1', 'daktent-v23-history2'];
 const scope = self.registration.scope;
 const shell = new URL('index.html', scope).href;
 const FILES = [
   'index.html', 'styles.css', 'loading.css', 'complete.css', 'v16.css',
   'active-view.css?v=21', 'v20.css?v=21', 'v21.css?v=21', 'login.css',
-  'background.css?history=2', 'v23.css?location=1', 'offline.css?v=1', 'background.jpg',
-  'app.js?location=1', 'offline.js?v=1', 'departure.js?v=1', 'navigation.js?clear=1',
+  'background.css?history=2', 'v23.css?category=1', 'offline.css?v=1', 'background.jpg',
+  'app.js?category=1', 'offline.js?v=1', 'departure.js?v=1', 'navigation.js?clear=1',
   'preparation.js?find=1', 'preparation.js?location=1', 'preparation.js?v=24', 'article-photos.js?fix=2',
   'api.js?v=23', 'auth.js?v=21', 'storage.js?v=21', 'seed.js?v=21', 'config.js?v=21',
   'manifest.webmanifest', 'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png'
