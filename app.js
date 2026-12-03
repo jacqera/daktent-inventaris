@@ -2,7 +2,7 @@ import {offline} from './offline.js?v=1';
 import {createArticlePhotos} from './article-photos.js?fix=2';
 const articlePhotos=createArticlePhotos({getItem:id=>state.data.items.find(x=>x.id===id),store,reload:load,toast,openPhoto:openLightbox});
 import {store} from './api.js?v=23';
-import {createPreparation} from './preparation.js?history=2';
+import {createPreparation} from './preparation.js?find=1';
 import {createNavigation} from './navigation.js?history=2';
 const preparation=createPreparation({getState:()=>state,store,header,nav,search,scopeBar,render,load,toast,openPhoto:src=>navigation.openPhoto(src)});
 const navigation=createNavigation({getState:()=>state,preparation,render,store});
@@ -87,7 +87,7 @@ async function load() {
   }
 }
 
-function login(message=''){offlineShowing=false;app.onclick=null;app.innerHTML=`<main class="login"><div class="login-logo">DT</div><p class="eyebrow pink">Privé inventaris</p><h1>Welkom terug</h1><p>Log in met jullie gezamenlijke account.</p>${message?`<div class="error">${esc(message)}</div>`:''}<form id="login-form"><label>E-mailadres<input name="email" type="email" autocomplete="username" required></label><label>Wachtwoord<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">Inloggen</button></form><small>Alle gegevens en foto's worden beveiligd centraal opgeslagen.</small></main>`;$('#login-form').onsubmit=async e=>{e.preventDefault();const b=e.submitter;b.disabled=true;b.textContent='Inloggen…';try{const f=new FormData(e.target);await auth.signIn(f.get('email'),f.get('password'));await load()}catch(err){login(err.message)}}}
+function login(message=''){preparation.clearLookup();offlineShowing=false;app.onclick=null;app.innerHTML=`<main class="login"><div class="login-logo">DT</div><p class="eyebrow pink">Privé inventaris</p><h1>Welkom terug</h1><p>Log in met jullie gezamenlijke account.</p>${message?`<div class="error">${esc(message)}</div>`:''}<form id="login-form"><label>E-mailadres<input name="email" type="email" autocomplete="username" required></label><label>Wachtwoord<input name="password" type="password" autocomplete="current-password" required></label><button class="primary" type="submit">Inloggen</button></form><small>Alle gegevens en foto's worden beveiligd centraal opgeslagen.</small></main>`;$('#login-form').onsubmit=async e=>{e.preventDefault();const b=e.submitter;b.disabled=true;b.textContent='Inloggen…';try{const f=new FormData(e.target);await auth.signIn(f.get('email'),f.get('password'));await load()}catch(err){login(err.message)}}}
 function failure(e){offlineShowing=false;state.data=null;app.onclick=null;app.innerHTML=`<main class="login"><div class="login-logo">!</div><h1>Verbinding mislukt</h1><p>${esc(e.message)}</p><button class="primary" id="retry">Opnieuw proberen</button></main>`;$('#retry').onclick=load}
 function nav(){return`<nav class="bottom-nav">${[['home','Start'],['inventory','Inventaris'],['check','Vertrek'],['settings','Beheer']].map(([v,l])=>`<button data-view="${v}" class="${state.view===v?'active':''}"><span>${icon[v]}</span>${l}</button>`).join('')}</nav><button class="fab" data-action="add" aria-label="Artikel toevoegen">＋</button>`}
 function header(title='Alles mee. Niets vergeten.',back=false){return`<header class="topbar">${back?'<button class="back" data-action="back">‹</button>':'<div class="brand">DT</div>'}<div><p class="eyebrow">Daktent inventaris</p><h1>${title}</h1></div><div class="avatar">J</div></header>`}
