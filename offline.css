@@ -1,0 +1,10 @@
+.offline-inventory { max-width: 680px; margin: 0 auto; padding: 16px 0 28px; }
+.offline-inventory h1 { margin: 4px 0 8px; }
+.offline-inventory > p:not(.eyebrow) { color: var(--muted); }
+.offline-search { display: grid; gap: 6px; margin: 20px 0 12px; }
+.offline-search input { min-width: 0; min-height: 46px; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.offline-inventory ul { list-style: none; padding: 0; display: grid; gap: 8px; }
+.offline-inventory li { display: grid; gap: 4px; padding: 12px; background: #17171c; border: 1px solid var(--line); border-radius: 12px; overflow-wrap: anywhere; }
+.offline-inventory li span { color: var(--muted); }
+.offline-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.settings button[data-action^="offline-"]:disabled { opacity: 0.6; }

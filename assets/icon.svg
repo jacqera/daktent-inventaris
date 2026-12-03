@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Daktent Inventaris">
+  <rect width="512" height="512" fill="#0a0a0d"/>
+  <path d="M154 326 256 174l102 152M137 326h238m-119-62-42 62m42-62 42 62" stroke="#ff2d95" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M256 121v17m-57 9 12 12m102-12-12 12" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none"/>
+</svg>
