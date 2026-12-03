@@ -20,3 +20,4 @@
 .departure-attention li small{display:block;margin-top:3px;color:#eed9ed;font-size:13px}
 .departure-attention p.departure-attention-note{font-size:12px}
 .measure-dialog form>.dialog-close{position:relative;inset:auto;display:block;margin:0 0 8px auto;z-index:2}
+.departure-prep-link{width:100%;min-height:46px;margin:0 0 14px;text-align:left;padding:10px 14px}
