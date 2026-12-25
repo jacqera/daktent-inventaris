@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'daktent-inventaris-shell-';
-const CACHE = CACHE_PREFIX + 'offline7';
+const CACHE = CACHE_PREFIX + 'offline8-private-seed';
 const OLD_DAKTENT_CACHES = ['daktent-v23-load1', 'daktent-v23-history2'];
 const scope = self.registration.scope;
 const shell = new URL('index.html', scope).href;

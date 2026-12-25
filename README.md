@@ -9,9 +9,9 @@ Serveer deze map met een eenvoudige statische webserver. Open daarna het getoond
 ## Supabase koppelen
 
 1. Voer de schema- en opeenvolgende migratiebestanden uit in de SQL Editor.
-2. Activeer e-mail/wachtwoord-authenticatie en maak de gezamenlijke gebruiker aan.
+2. Activeer e-mail/wachtwoord-authenticatie. Beperk registratie en database- en fotobeleid tot expliciet goedgekeurde accounts.
 3. Vul alleen de project-URL en publishable key in `config.js` in. Gebruik nooit een service-role key.
-4. Publiceer de bestanden rechtstreeks via GitHub Pages.
+4. Publiceer de bestanden via een HTTPS-host; gebruik een privé-repository en toegangscontrole indien beschikbaar.
 
 ## Versie 21
 
@@ -26,9 +26,9 @@ Serveer deze map met een eenvoudige statische webserver. Open daarna het getoond
 ## Bestanden
 
 - `index.html`, `styles.css`, `app.js`: interface en interacties
-- `api.js`: lokale en Supabase datastore-adapters
+- `api.js`: Supabase datastore-adapter
 - `auth.js`, `storage.js`: browser-native Supabase Auth- en Storage-clients
-- `seed.js`: zes boxen en voorbeeldinventaris
+- `seed.js`: algemene categorieën en locaties; persoonlijke gegevens staan alleen in Supabase.
 - `manifest.webmanifest`, `sw.js`: installatie en offline fallback
 - `supabase-schema.sql`: tabellen, indexen, RLS en privé-opslagbucket
 
